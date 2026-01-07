@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Điện Nước HOÀNG LONG </title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+        }
+
+        /* HEADER */
+        header {
+            background: #0077cc;
+            color: white;
+            text-align: center;
+            padding: 25px 10px;
+        }
+
+        /* MENU */
+        nav {
+            background: #333;
+            text-align: center;
+            padding: 10px;
+        }
+
+        nav a {
+            color: white;
+            margin: 0 15px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        /* SECTION */
+        section {
+            padding: 30px 15px;
+            max-width: 900px;
+            margin: auto;
+        }
+
+        h2 {
+            color: #0077cc;
+        }
+
+        ul {
+            padding-left: 20px;
+        }
+
+        /* FOOTER */
+        footer {
+            background: #f1f1f1;
+            text-align: center;
+            padding: 15px;
+            font-size: 14px;
+        }
+
+        /* ===== CỤM NÚT LIÊN HỆ NỔI ===== */
+        .contact-float {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            z-index: 9999;
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+
+        .float-btn {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            padding: 12px 16px;
+            color: white;
+            text-decoration: none;
+            border-radius: 30px;
+            font-size: 14px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+            transition: 0.2s;
+        }
+
+        .float-btn:hover {
+            transform: scale(1.08);
+        }
+
+        .float-btn img {
+            width: 22px;
+            height: 22px;
+        }
+
+        .zalo {
+            background: #0068ff;
+        }
+
+        .phone {
+            background: #e63946;
+        }
+
+        .facebook {
+            background: #1877f2;
+            font-weight: bold;
+        }
+
+        /* MOBILE */
+        @media (max-width: 600px) {
+            nav a {
+                display: inline-block;
+                margin: 5px 10px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <h1>ĐIỆN NƯỚC HOÀNG LONG</h1>
+        <p>Sửa chữa nhanh – Giá hợp lý – Phục vụ 24/7</p>
+    </header>
+
+    <!-- MENU -->
+    <nav>
+        <a href="#gioithieu">Giới thiệu</a>
+        <a href="#dichvu">Dịch vụ</a>
+        <a href="#lienhe">Liên hệ</a>
+    </nav>
+
+    <!-- GIỚI THIỆU -->
+    <section id="gioithieu">
+        <h2>Giới thiệu</h2>
+        <p>
+            Điện Nước HOÀNG LONG chuyên sửa chữa, lắp đặt, tư vẫn hệ thống điện nước
+            dân dụng và công trình. Đội ngũ thợ tay nghề cao, phục vụ tận nơi,
+            nhanh chóng – an toàn – tiết kiệm.
+        </p>
+    </section>
+
+    <!-- DỊCH VỤ -->
+    <section id="dichvu">
+        <h2>Dịch vụ</h2>
+        <ul>
+            <li>Sửa điện chập cháy, mất điện</li>
+            <li>Lắp đặt – sửa ống nước</li>
+            <li>Thông nghẹt đường ống</li>
+            <li>Bảo trì điện nước định kỳ</li>
+            <li>Vệ sinh bảo dưỡng điều hoà,máy giặt</li>
+            <li>Lắp đặt camera an ninh</li>
+            <li>Nhận lắp đặt hệ thống điện, nước dân dung và công trình </li>
+
+        </ul>
+    </section>
+
+    <!-- LIÊN HỆ -->
+    <section id="lienhe">
+        <h2>Liên hệ</h2>
+        <p>📞 Hotline: <strong>0778 57 68 78</strong></p>
+        <p>💬 Zalo: <strong>0985 466 153</strong></p>
+        <p>📘 Facebook: <strong>ĐÀO HOÀNG LONG</strong></p>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        © 2026 Điện Nước HOÀNG LONG – All rights reserved
+    </footer>
+
+    <!-- ===== NÚT LIÊN HỆ NỔI ===== -->
+    <div class="contact-float">
+
+        <!-- ZALO -->
+        <a href="https://zalo.me/0985466153" target="_blank" class="float-btn zalo">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/9/91/Icon_of_Zalo.svg">
+            Zalo
+        </a>
+
+        <!-- GỌI ĐIỆN -->
+        <a href="tel:0778576878" class="float-btn phone">
+            📞 Gọi
+        </a>
+
+        <!-- FACEBOOK -->
+        <a href="https://www.facebook.com/giobe.nghean.395" target="_blank" class="float-btn facebook">
+            f Facebook
+        </a>
+
+    </div>
+
+</body>
+</html>
